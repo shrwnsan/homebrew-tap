@@ -1,8 +1,8 @@
 class TailrouteCli < Formula
   desc "Automatic Tailscale + VPN coexistence for macOS"
   homepage "https://tailroute.app"
-  url "https://github.com/shrwnsan/tailroute-cli/archive/refs/tags/v0.9.8.tar.gz"
-  sha256 "6efee6891b258135dbf58048a0324906cbb2f5d9b009cab613dfd13dc851b80f"
+  url "https://github.com/shrwnsan/tailroute-cli/archive/refs/tags/v0.9.9.tar.gz"
+  sha256 "2162f1154d8a72f2c5e1a9585b3ba03f1fe601f915592fdd0f26f0752f60fd70"
   license "Apache-2.0"
   head "https://github.com/shrwnsan/tailroute-cli.git", branch: "main"
 
@@ -13,12 +13,12 @@ class TailrouteCli < Formula
   resource "proxy" do
     on_macos do
       on_arm do
-        url "https://github.com/shrwnsan/tailroute-cli/releases/download/v0.9.8/tailroute-proxy-darwin-arm64"
-        sha256 "bbaab0377515f07cdf94ea8816492a90bd381454b4054971f376401f46e9be77"
+        url "https://github.com/shrwnsan/tailroute-cli/releases/download/v0.9.9/tailroute-proxy-darwin-arm64"
+        sha256 "5d392eafb719c5e7c94335a26c902a981c625ff6be72db1f630cc5eec35ff64d"
       end
       on_intel do
-        url "https://github.com/shrwnsan/tailroute-cli/releases/download/v0.9.8/tailroute-proxy-darwin-amd64"
-        sha256 "a5abc7e89d854cf317016dd941b0cf63b0de42a5f51700beb27f724fb4fbde7e"
+        url "https://github.com/shrwnsan/tailroute-cli/releases/download/v0.9.9/tailroute-proxy-darwin-amd64"
+        sha256 "1054f3493891b14ddd27399eccadc9503c99c1cc3e45b5bed487675e4cfe55bf"
       end
     end
   end
