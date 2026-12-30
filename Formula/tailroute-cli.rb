@@ -14,11 +14,11 @@ class TailrouteCli < Formula
     on_macos do
       on_arm do
         url "https://github.com/shrwnsan/tailroute-cli/releases/download/v0.9.9/tailroute-proxy-darwin-arm64"
-        sha256 "5d392eafb719c5e7c94335a26c902a981c625ff6be72db1f630cc5eec35ff64d"
+        sha256 "b21366030a956a5aac3f262e30954640a0e0e7a5d2924ae9dfe1f4fd2b1a9a78"
       end
       on_intel do
         url "https://github.com/shrwnsan/tailroute-cli/releases/download/v0.9.9/tailroute-proxy-darwin-amd64"
-        sha256 "1054f3493891b14ddd27399eccadc9503c99c1cc3e45b5bed487675e4cfe55bf"
+        sha256 "ffaa23f5320910b60204f42353191a86c3558e1201ca133eb8a3964315c9b3a5"
       end
     end
   end
